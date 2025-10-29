@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I am Manjul Bargara from Singapore 👋
 
 <!--
 **manjulbargara987876/manjulbargara987876** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
